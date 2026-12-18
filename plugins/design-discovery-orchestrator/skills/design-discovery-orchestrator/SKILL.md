@@ -63,8 +63,11 @@ branch/worktree and an explicit changed-file allowlist.
 
 ## Phase 1: Focused parallel discovery
 
-Use the smallest set of distinct lanes that covers the risk. Usually two or
-three lanes are enough; add the fourth only for complex or high-risk work.
+Use the smallest set of distinct lanes that covers the risk. The default budget
+is three discovery agents: product-pattern research, repository/design-system
+audit, and UX/accessibility/state review. Add the component/motion lane only for
+complex or high-risk work. Never exceed four discovery agents, twelve public
+reference pages, or three research rounds for one task without user approval.
 
 | Lane | Question | Output |
 | --- | --- | --- |
@@ -76,6 +79,13 @@ three lanes are enough; add the fourth only for complex or high-risk work.
 Run independent lanes in parallel. Do not assign overlapping “research the
 design” tasks. Each lane returns only findings, evidence paths/URLs, blockers,
 recommended actions, and checks performed.
+
+Create one research packet at the repository's approved design-doc location (or
+in a temporary workspace for read-only work). It must contain the task id, the
+lanes used, source URLs, deduplicated findings, rejected references, open
+questions, and a timestamp. Later agents read this packet instead of repeating
+the same browsing. If the repository has no approved documentation location,
+state that the packet is ephemeral and include its path in the final report.
 
 ## Phase 2: Public reference research
 
@@ -139,6 +149,8 @@ After selection, write or present a compact design brief containing:
 - responsive behavior and accessibility requirements;
 - motion budget and reduced-motion behavior;
 - existing files to reuse, files allowed to change, and explicit non-goals;
+- component-audit evidence paths showing which installed/repository primitives
+  were reused or why an existing primitive was insufficient;
 - acceptance criteria and visual verification plan.
 
 Do not begin functional UI wiring if the required data/API contract is not
@@ -178,6 +190,11 @@ experimental. Keep implementation ownership narrow:
 4. the principal agent routes findings to the owning lane and prevents scope
    creep.
 
+Completion requires the principal agent to confirm: one frozen direction, one
+changed-file allowlist, no unresolved blocking research question, and one
+independent verifier assigned. If any condition is missing, remain in planning
+and do not start implementation.
+
 Do not let UI agents patch backend contracts, hide failed reads, or invent
 telemetry fields. Keep route, data, permission, and audit boundaries intact.
 
@@ -211,6 +228,8 @@ missing authority is a clear blocker.
 - Preserve rejected references and verified findings as artifacts; do not repeat
   the same browsing or repository audit.
 - Return concise reports with findings, evidence, blockers, actions, and checks.
+- Include gate status, command/output evidence paths, screenshot paths, and an
+  explicit `N/A` reason for checks that cannot run.
 - Run focused checks after each slice and full checks only at defined gates.
 - Avoid progress narration, duplicate summaries, speculative features, and
   unnecessary file reads.

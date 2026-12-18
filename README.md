@@ -24,6 +24,12 @@ codex plugin marketplace add sraveshnandan/design-discovery-orchestrator
 Then install `design-discovery-orchestrator` from the marketplace, or invoke
 the included skill explicitly as `$design-discovery-orchestrator`.
 
+Validate a checkout before publishing changes:
+
+```bash
+python3 plugins/design-discovery-orchestrator/scripts/validate_package.py
+```
+
 ## Direct skill installation
 
 ```text

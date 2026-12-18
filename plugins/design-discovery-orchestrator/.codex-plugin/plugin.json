@@ -9,6 +9,6 @@
   "homepage": "https://github.com/sraveshnandan/design-discovery-orchestrator",
   "repository": "https://github.com/sraveshnandan/design-discovery-orchestrator",
   "license": "MIT",
-  "keywords": ["design", "ui", "ux", "orchestration", "frontend"],
+  "keywords": ["design", "ui", "ux", "orchestration", "frontend", "accessibility", "token-efficiency"],
   "skills": "./skills/"
 }
