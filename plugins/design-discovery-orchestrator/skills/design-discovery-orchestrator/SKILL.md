@@ -1,6 +1,6 @@
 ---
 name: design-discovery-orchestrator
-description: Research and plan high-quality product screens and pages before implementation. Use when a user requests a new UI, dashboard, page, route, redesign, or substantial interaction change; skip pure backend work and trivial visual bug fixes.
+description: Research similar products, present approved design directions, and orchestrate efficient UI implementation for new screens, dashboards, pages, routes, or substantial interaction changes; skip pure backend work and trivial visual bug fixes.
 metadata:
   short-description: Research, compare, approve, and implement UI directions efficiently
 ---
