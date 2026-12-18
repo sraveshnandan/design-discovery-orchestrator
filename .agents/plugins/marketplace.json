@@ -2,7 +2,7 @@
   "name": "sraveshnandan-design-skills",
   "plugins": [
     {
-      "name": "design-discovery-orchestrator",
+      "name": "design-discovery",
       "source": {
         "source": "local",
         "path": "./plugins/design-discovery-orchestrator"

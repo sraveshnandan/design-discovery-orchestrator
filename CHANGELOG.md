@@ -1,5 +1,11 @@
 # Changelog
 
+## 1.1.0
+
+- Shortened the invocation name to `design-discovery` while preserving the
+  descriptive display title “Design Discovery Orchestrator”.
+- Updated skills.sh, Codex plugin, and direct-install examples.
+
 ## 1.0.2
 
 - Added bounded discovery budgets and research-packet reuse.

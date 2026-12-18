@@ -37,7 +37,7 @@ about unavailable data, permissions, and accessibility states.
 
 ```bash
 npx skills add sraveshnandan/design-discovery-orchestrator \
-  --skill design-discovery-orchestrator
+  --skill design-discovery
 ```
 
 Install for a specific supported agent with the CLI's `-a` option, or omit it
@@ -47,13 +47,13 @@ to choose interactively.
 
 ```bash
 codex plugin marketplace add sraveshnandan/design-discovery-orchestrator
-codex plugin add design-discovery-orchestrator@sraveshnandan-design-skills
+codex plugin add design-discovery@sraveshnandan-design-skills
 ```
 
 ### Direct skill installation
 
 ```text
-$skill-installer install https://github.com/sraveshnandan/design-discovery-orchestrator/tree/main/plugins/design-discovery-orchestrator/skills/design-discovery-orchestrator
+$skill-installer install https://github.com/sraveshnandan/design-discovery-orchestrator/tree/main/plugins/design-discovery-orchestrator/skills/design-discovery
 ```
 
 ## Example prompts

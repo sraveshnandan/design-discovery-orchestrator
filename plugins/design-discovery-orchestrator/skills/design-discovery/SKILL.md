@@ -1,5 +1,5 @@
 ---
-name: design-discovery-orchestrator
+name: design-discovery
 description: Research similar products, present approved design directions, and orchestrate efficient UI implementation for new screens, dashboards, pages, routes, or substantial interaction changes; skip pure backend work and trivial visual bug fixes.
 metadata:
   short-description: Research, compare, approve, and implement UI directions efficiently
