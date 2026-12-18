@@ -1,0 +1,4 @@
+interface:
+  display_name: "Design Discovery Orchestrator"
+  short_description: "Research, approve, and build product UI directions efficiently"
+  default_prompt: "Use $design-discovery-orchestrator to research relevant public UI patterns, audit the current product context, present up to three design directions, wait for my choice, then implement and verify the selected direction with focused subagents."

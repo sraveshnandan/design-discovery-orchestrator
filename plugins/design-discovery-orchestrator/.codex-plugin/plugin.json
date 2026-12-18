@@ -1,0 +1,14 @@
+{
+  "name": "design-discovery-orchestrator",
+  "version": "1.0.0",
+  "description": "Research, compare, approve, and efficiently implement original product UI directions with focused subagents, existing components, accessibility gates, and token-efficient verification.",
+  "author": {
+    "name": "Sarvesh Nandan",
+    "url": "https://github.com/sraveshnandan"
+  },
+  "homepage": "https://github.com/sraveshnandan/design-discovery-orchestrator",
+  "repository": "https://github.com/sraveshnandan/design-discovery-orchestrator",
+  "license": "MIT",
+  "keywords": ["design", "ui", "ux", "orchestration", "frontend"],
+  "skills": "./skills/"
+}
